@@ -5,7 +5,7 @@ Nyxt - the hacker's browser.
 
 |---------+------------------------------------------------|
 | source  | git:https://github.com/atlas-engineer/nyxt.git |
-| commit  | 366f21b                                      |
+| commit  | 5ca1d0f                                      |
 | systems | nyxt                                           |
 |---------+------------------------------------------------|
  
